@@ -1,0 +1,19 @@
+# ===== Spring Boot =====
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/
+*.log
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== ENV / Secrets =====
+.env*
+application-*.yml
+application-*.properties
